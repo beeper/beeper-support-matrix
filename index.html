@@ -634,7 +634,7 @@ const networkData = {
         files: cell('partial', 'Uploaded files work both ways. Google Drive files come into Beeper as links, and Beeper cannot send native Drive file cards.'),
         voice: cell('partial', 'Audio messages appear as regular attachments in Beeper, without Google Chat\'s voice-message features or transcripts.'),
         history: cell('partial', 'Beeper adds up to 10 recent chats. Direct messages and unthreaded chats start with at most one recent main message, and replies to that message may also appear. Threaded Spaces do not receive an initial thread-history import, and older history cannot be loaded by scrolling.'),
-        redactions: cell('yes'),
+        redactions: cell('partial', 'You can delete your own messages in direct messages and Spaces. Google Chat does not allow deleting messages in mixed conversations between a personal Gmail account and a Google Workspace account, such as a 1:1 DM between the two or a personal account posting in a Workspace Space.'),
         createChat: cell('no'),
         edits: cell('yes'),
         typing: cell('yes', 'Typing indicators work both ways for the conversation. Beeper does not preserve which thread someone is typing in.'),
